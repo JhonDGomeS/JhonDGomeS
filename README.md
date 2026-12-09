@@ -1,7 +1,7 @@
 
 <h3 align="center">Formado em Licenciatura em Matemática <br>
 Formado em Licenciatura em Física <br>
-Estudante de Ciência da computação <br>
+Formado em Ciência da computação <br>
 Cocriador da página DES Codex 💻 🐺 </h3>
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=jhondgomes&label=Profile%20views&color=0e75b6&style=flat" alt="jhondgomes" /> </p>
